@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Library</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 60px auto; color: #222; }
+        h1 { border-bottom: 2px solid #222; padding-bottom: 8px; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+        li { margin: 8px 0; }
+    </style>
+</head>
+<body>
+    <h1>📚 Book Library API</h1>
+    <p>A simple HTTP/1.1 server built from scratch using raw TCP sockets.</p>
+    <h2>Available endpoints</h2>
+    <ul>
+        <li><code>GET /books</code> — list all books</li>
+        <li><code>GET /books/:id</code> — get a single book</li>
+        <li><code>POST /books</code> — create a book</li>
+        <li><code>PUT /books/:id</code> — update a book</li>
+        <li><code>DELETE /books/:id</code> — delete a book</li>
+    </ul>
+    <h2>Example</h2>
+    <p>Create a book:</p>
+    <pre><code>curl -X POST http://localhost:8080/books \
+  -H "Content-Type: application/json" \
+  -d '{"title":"1984","author":"Orwell","year":1949}'</code></pre>
+</body>
+</html>
